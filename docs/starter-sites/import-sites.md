@@ -10,3 +10,6 @@ To import the starter sites please follow the following instruction
 ##### Step 4: Import the desired Starter Site from the available options based on your needs.
 
 ![Starter Sites Import](./assets/img/starter-sites-import.png)
+
+!!! note "Safe by default"
+    Imports are checked and cleaned before content is added to your site.

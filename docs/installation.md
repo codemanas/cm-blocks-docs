@@ -1,7 +1,8 @@
-## Minimum Requirements 
+## Minimum Requirements
 <ul>
 
-   <li><b> PHP 7.4</b> required or greater </li>
+   <li><b>WordPress 7.1</b> or greater is required </li>
+   <li><b>PHP 8.2</b> or greater is required </li>
    <li> <b>MySQL 5.6</b> or greater is recommended </li>
 </ul>
 

@@ -23,5 +23,8 @@ Here are the steps to add our built-in patterns to your website:
 * Simply click on the pattern, you want to insert into your page or post, and then you can add, remove, or edit the content as needed 
 * Lastly, click on Publish to save changes,
 
+!!! note "Safe by default"
+    Imports are checked and cleaned before content is added to your site.
+
 
 

@@ -27,3 +27,7 @@ usability.
    ![Select Group Block](assets/img/select-group-block.png)
 6. Go to the settings panel on the right, click on the Style tab, and then choose the Background option to set a background color.
    ![Select Style Tab And Add Background](assets/img/select-style-for-background.png)
+## Troubleshooting
+
+!!! tip "Sticky header settings not saving?"
+    If your editor layout defaults or sticky header settings did not save before, update to **CM Blocks 4.0.0** and re-save the setting.

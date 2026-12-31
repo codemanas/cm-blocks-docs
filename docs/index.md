@@ -14,3 +14,9 @@ You can also combine multiple blocks, customize it and make stunning posts and p
     <li>Customizable options.</li>
     <li>Setting and Styles tab for each blocks.</li>
 </ul>
+
+!!! tip "New in CM Blocks 4.0.0"
+    - [CM Popup](popup.md) — build popups in the editor and choose where they show.
+    - [AI / MCP Connector](features/ai-mcp-connector.md) — connect your site with supported AI tools.
+
+    See [What's new in 4.0.0](whats-new.md) for the full list of changes.

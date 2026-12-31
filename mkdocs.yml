@@ -20,6 +20,7 @@ extra:
 extra_css:
   - css/extra.css
 markdown_extensions:
+  - admonition
   - pymdownx.tasklist:
       custom_checkbox: true
 plugins:
@@ -33,10 +34,12 @@ plugins:
 nav:
   - Introduction: index.md
   - Installation: installation.md
+  - What's new in 4.0.0: whats-new.md
   - Blocks Template: template.md
   - Blocks:
       - Accordion: accordion.md
       - Advance Heading: advance-heading.md
+      - CM Popup: popup.md
       - Countdown: countdown.md
       - Counter: counter.md
       - Icon: icon.md
@@ -51,8 +54,10 @@ nav:
       - Star Rating: star-rating.md
       - Timeline: timeline.md
       - Time to Read: time-to-read.md
+      - Video Cover: video-cover.md
 
   - Features:
+      - AI / MCP Connector: features/ai-mcp-connector.md
       - Block Visibility: features/block-visibility.md
       - Site: features/site.md
       - Scroll to Top: features/scroll-to-top.md
